@@ -1,8 +1,8 @@
 #!name=中国大陆直连
 #!desc=中国大陆常用服务直连规则，导入时策略请选择 DIRECT（直连），并放在代理规则与 FINAL 之前
 #!author=outuoni
-#!homepage=https://github.com/outuoni/ios-Script
-#!raw-url=https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ChinaDirect.list
+#!homepage=https://github.com/outuoni/Loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/ChinaDirect.list
 #!date=2026-12-22
 #############################################
 # 参考 luestr/ShuntRules 的合并思路：将常用域名规则与 GeoIP 规则合并为一份 Loon 规则文件
