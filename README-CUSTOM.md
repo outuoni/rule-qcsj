@@ -4,7 +4,34 @@ Loon、Quantumult X、Surge、Stash、Clash、Shadowrocket 每个平台一份，
 
 > 策略说明：`DIRECT`=直连，`REJECT`=拒绝，`PROXY`=代理。请确保你的配置里有名为 `PROXY` 的策略组，或把文件里的 `PROXY` 批量替换为你的策略组名。顺序很重要：直连与广告拦截在前，兜底代理在最后，请勿打乱。
 
-## 平台链接
+## 自选策略版（推荐）
+
+每个场景一个文件，文件内不写死策略，导入时由你自己选择策略组。按表格顺序导入，兜底代理放最后。
+
+| 场景 | 建议策略 | Loon | QuanX | Surge | Stash | Clash | Shadowrocket |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 局域网与大陆直连 | DIRECT | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/ChinaDirect.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/ChinaDirect.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/ChinaDirect.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/ChinaDirect.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/ChinaDirect.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/ChinaDirect.list) |
+| 广告拦截 | REJECT | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/Advertising.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/Advertising.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/Advertising.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/Advertising.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/Advertising.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/Advertising.list) |
+| AI 服务 | 代理组 | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/AI.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/AI.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/AI.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/AI.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/AI.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/AI.list) |
+| 流媒体 | 代理组 | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/Streaming.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/Streaming.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/Streaming.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/Streaming.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/Streaming.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/Streaming.list) |
+| 社交与通讯 | 代理组 | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/Social.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/Social.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/Social.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/Social.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/Social.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/Social.list) |
+| Apple 与 Microsoft | DIRECT | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/AppleMicrosoft.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/AppleMicrosoft.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/AppleMicrosoft.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/AppleMicrosoft.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/AppleMicrosoft.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/AppleMicrosoft.list) |
+| Apple 媒体与 Google/GitHub | 代理组 | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/GoogleGitHub.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/GoogleGitHub.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/GoogleGitHub.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/GoogleGitHub.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/GoogleGitHub.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/GoogleGitHub.list) |
+| 游戏与购物 | 代理组 | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/GamesShopping.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/GamesShopping.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/GamesShopping.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/GamesShopping.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/GamesShopping.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/GamesShopping.list) |
+| 兜底代理 | 代理组 | [Loon](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Loon/rule/Custom/ProxyFallback.list) | [QuanX](https://raw.githubusercontent.com/outuoni/Loon-rule/main/QuantumultX/filter/Custom/ProxyFallback.list) | [Surge](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Surge/rule/Custom/ProxyFallback.list) | [Stash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Stash/rule/Custom/ProxyFallback.yaml) | [Clash](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Clash/rule/Custom/ProxyFallback.yaml) | [Shadowrocket](https://raw.githubusercontent.com/outuoni/Loon-rule/main/Shadowrocket/rule/Custom/ProxyFallback.list) |
+
+各平台选择策略的方式：
+
+- **Loon / Shadowrocket**：添加远程规则时，在界面里为每个文件选择策略。
+- **Quantumult X**：`filter_remote` 添加时加 `force-policy=你选择的策略`，覆盖文件内的占位策略名。
+- **Surge**：`RULE-SET,文件URL,你选择的策略`
+- **Stash / Clash**：先以 rule-provider（`behavior: classical`）引用文件，再用 `RULE-SET,名称,你选择的策略` 指定策略；Clash 最后另加 `MATCH,你选择的策略` 兜底。
+
+## 固定策略版
+
+下面每个平台一份的合集文件已写死 `DIRECT` / `REJECT` / `PROXY`，适合配置里已有 `PROXY` 策略组、想一次导入的用户。
+
+## 平台链接（固定策略版）
 
 | 平台 | 文件 | Raw 链接 | 导入方式 |
 | --- | --- | --- | --- |
