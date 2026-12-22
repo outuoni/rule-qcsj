@@ -20,6 +20,8 @@ https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/<
 
 导入时按需要选择策略，例如中国大陆相关分类选择 DIRECT（直连），国外服务选择代理，广告类选择 REJECT（拒绝）。
 
+注：`Advertising` 与 `AdvertisingTest` 单文件过大，拆分为 4 个部分（`.part1.lsr` 至 `.part4.lsr`），导入时请将各部分都添加并选择相同策略。
+
 ## 规则目录
 
 | # | 分类 | 规则数 | 规则链接 |
@@ -69,10 +71,10 @@ https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/<
 | 0043 | Adidas | 19 | [Adidas.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Adidas.lsr) |
 | 0044 | Adobe | 137 | [Adobe.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Adobe.lsr) |
 | 0045 | AdobeActivation | 118 | [AdobeActivation.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/AdobeActivation.lsr) |
-| 0046 | Advertising | 291173 | [Advertising.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Advertising.lsr) |
+| 0046 | Advertising | 291173 | [part1](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Advertising.part1.lsr) [part2](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Advertising.part2.lsr) [part3](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Advertising.part3.lsr) [part4](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Advertising.part4.lsr) |
 | 0047 | AdvertisingLite | 38068 | [AdvertisingLite.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/AdvertisingLite.lsr) |
 | 0048 | AdvertisingMiTV | 165 | [AdvertisingMiTV.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/AdvertisingMiTV.lsr) |
-| 0049 | AdvertisingTest | 315862 | [AdvertisingTest.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/AdvertisingTest.lsr) |
+| 0049 | AdvertisingTest | 315862 | [part1](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/AdvertisingTest.part1.lsr) [part2](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/AdvertisingTest.part2.lsr) [part3](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/AdvertisingTest.part3.lsr) [part4](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/AdvertisingTest.part4.lsr) |
 | 0050 | Aerogard | 3 | [Aerogard.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Aerogard.lsr) |
 | 0051 | Afdian | 2 | [Afdian.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Afdian.lsr) |
 | 0052 | Agora | 3 | [Agora.lsr](https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ShuntRules/Agora.lsr) |
