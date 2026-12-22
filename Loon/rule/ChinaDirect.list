@@ -1,0 +1,184 @@
+#!name=中国大陆直连
+#!desc=中国大陆常用服务直连规则，导入时策略请选择 DIRECT（直连），并放在代理规则与 FINAL 之前
+#!author=outuoni
+#!homepage=https://github.com/outuoni/ios-Script
+#!raw-url=https://raw.githubusercontent.com/outuoni/ios-Script/main/Loon/rule/ChinaDirect.list
+#!date=2026-12-22
+#############################################
+# 参考 luestr/ShuntRules 的合并思路：将常用域名规则与 GeoIP 规则合并为一份 Loon 规则文件
+# 参考项目：https://github.com/luestr/ShuntRules
+# 说明：本文件为常用场景的精选规则，不等同于 ShuntRules 的 China 全量规则
+# 使用：Loon 导入本规则时，策略选择 DIRECT（直连）
+#############################################
+
+# 中国大陆域名后缀
+DOMAIN-SUFFIX,cn
+
+# 政务与公共服务
+DOMAIN-SUFFIX,12306.cn
+DOMAIN-SUFFIX,chsi.com.cn
+DOMAIN-SUFFIX,xuexi.cn
+DOMAIN-SUFFIX,chinatax.gov.cn
+DOMAIN-SUFFIX,customs.gov.cn
+DOMAIN-SUFFIX,miit.gov.cn
+DOMAIN-SUFFIX,mps.gov.cn
+DOMAIN-SUFFIX,nhsa.gov.cn
+DOMAIN-SUFFIX,weather.com.cn
+
+# 运营商
+DOMAIN-SUFFIX,10086.cn
+DOMAIN-SUFFIX,10010.com
+DOMAIN-SUFFIX,189.cn
+DOMAIN-SUFFIX,chinamobile.com
+DOMAIN-SUFFIX,chinatelecom.com.cn
+DOMAIN-SUFFIX,chinaunicom.cn
+
+# 银行与支付
+DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,bankcomm.com
+DOMAIN-SUFFIX,boc.cn
+DOMAIN-SUFFIX,ccb.com
+DOMAIN-SUFFIX,ceb-bank.com
+DOMAIN-SUFFIX,cib.com.cn
+DOMAIN-SUFFIX,citicbank.com
+DOMAIN-SUFFIX,cmbchina.com
+DOMAIN-SUFFIX,cmbc.com.cn
+DOMAIN-SUFFIX,icbc.com.cn
+DOMAIN-SUFFIX,psbc.com
+DOMAIN-SUFFIX,spdb.com.cn
+DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,unionpay.com
+
+# 阿里巴巴与淘宝系
+DOMAIN-SUFFIX,1688.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,alibaba.com
+DOMAIN-SUFFIX,aliyun.com
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,ele.me
+DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,goofish.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,tbcdn.cn
+DOMAIN-SUFFIX,tmall.com
+DOMAIN-SUFFIX,youku.com
+
+# 腾讯与微信系
+DOMAIN-SUFFIX,gtimg.cn
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,myqcloud.com
+DOMAIN-SUFFIX,qcloud.com
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,weixin.qq.com
+
+# 百度系
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,baidubce.com
+DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,bdstatic.com
+
+# 字节跳动大陆服务
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,bytecdn.cn
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,ixigua.com
+DOMAIN-SUFFIX,pstatp.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,toutiao.com
+DOMAIN-SUFFIX,volcengine.com
+
+# 电商与本地生活
+DOMAIN-SUFFIX,360buyimg.com
+DOMAIN-SUFFIX,58.com
+DOMAIN-SUFFIX,anjuke.com
+DOMAIN-SUFFIX,beike.com
+DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,lianjia.com
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,sankuai.com
+DOMAIN-SUFFIX,suning.com
+DOMAIN-SUFFIX,vip.com
+DOMAIN-SUFFIX,yangkeduo.com
+
+# 视频、音乐与直播
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,bilivideo.cn
+DOMAIN-SUFFIX,douyu.com
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,huya.com
+DOMAIN-SUFFIX,iqiyi.com
+DOMAIN-SUFFIX,iqiyipic.com
+DOMAIN-SUFFIX,kugou.com
+DOMAIN-SUFFIX,kuwo.cn
+DOMAIN-SUFFIX,le.com
+DOMAIN-SUFFIX,mgtv.com
+DOMAIN-SUFFIX,pptv.com
+
+# 社交与社区
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,doubanio.com
+DOMAIN-SUFFIX,gifshow.com
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN-SUFFIX,kwimgs.com
+DOMAIN-SUFFIX,sina.com.cn
+DOMAIN-SUFFIX,sinaimg.cn
+DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,zhihu.com
+DOMAIN-SUFFIX,zhimg.com
+
+# 网易与搜狐
+DOMAIN-SUFFIX,126.com
+DOMAIN-SUFFIX,127.net
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,netease.com
+DOMAIN-SUFFIX,sohu.com
+DOMAIN-SUFFIX,youdao.com
+
+# 新闻媒体
+DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,ifeng.com
+DOMAIN-SUFFIX,people.com.cn
+DOMAIN-SUFFIX,thepaper.cn
+DOMAIN-SUFFIX,xinhuanet.com
+
+# 出行、地图与旅游
+DOMAIN-SUFFIX,airchina.com.cn
+DOMAIN-SUFFIX,ceair.com
+DOMAIN-SUFFIX,csair.com
+DOMAIN-SUFFIX,ctrip.com
+DOMAIN-SUFFIX,didichuxing.com
+DOMAIN-SUFFIX,hellobike.com
+DOMAIN-SUFFIX,qunar.com
+
+# 汽车与房产
+DOMAIN-SUFFIX,autohome.com.cn
+DOMAIN-SUFFIX,dongchedi.com
+DOMAIN-SUFFIX,fang.com
+
+# 云服务与 CDN
+DOMAIN-SUFFIX,baishan.com
+DOMAIN-SUFFIX,qbox.me
+DOMAIN-SUFFIX,qiniu.com
+DOMAIN-SUFFIX,qiniudn.com
+DOMAIN-SUFFIX,upyun.com
+DOMAIN-SUFFIX,volces.com
+
+# 中国大陆 IP 兜底
+# 放在域名规则之后，用于匹配解析到中国大陆 IP 的连接
+GEOIP,CN
