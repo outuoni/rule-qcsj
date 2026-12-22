@@ -2,7 +2,7 @@
 
 本仓库为多平台规则合集，结构如下：
 
-- **Loon LSR 规则库**：`Loon/rule/ShuntRules/`，668 个分类的 `.lsr` 文件，单独一个文件夹，索引见该目录 README。
+- **Loon LSR 规则库**：已移动到独立仓库 [outuoni/loon-rule](https://github.com/outuoni/loon-rule) 的 `rule/` 目录，668 个分类的 `.lsr` 文件。本仓库 `Loon/rule/ShuntRules/` 为移动前的副本。
 - **六平台定制规则库**：Loon / Quantumult X / Surge / Stash / Clash / Shadowrocket，见下方自选策略版与固定策略版。
 - 其余目录为各平台的插件、重写、脚本等。
 
