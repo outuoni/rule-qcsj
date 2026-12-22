@@ -7,7 +7,7 @@
 #############################################
 # 参考 luestr/ShuntRules 的合并思路：将常用域名规则与 GeoIP 规则合并为一份 Loon 规则文件
 # 参考项目：https://github.com/luestr/ShuntRules
-# 说明：本文件为常用场景的精选规则，不等同于 ShuntRules 的 China 全量规则
+# 说明：本文件为扩充版常用场景规则，覆盖大陆主要互联网服务，不等同于 ShuntRules 的 China 全量规则
 # 使用：Loon 导入本规则时，策略选择 DIRECT（直连）
 #############################################
 
@@ -178,6 +178,297 @@ DOMAIN-SUFFIX,qiniu.com
 DOMAIN-SUFFIX,qiniudn.com
 DOMAIN-SUFFIX,upyun.com
 DOMAIN-SUFFIX,volces.com
+
+# 搜索、浏览器与输入法
+DOMAIN-SUFFIX,360.cn
+DOMAIN-SUFFIX,360.com
+DOMAIN-SUFFIX,iflytek.com
+DOMAIN-SUFFIX,liebao.cn
+DOMAIN-SUFFIX,maxthon.cn
+DOMAIN-SUFFIX,qihoo.com
+DOMAIN-SUFFIX,quark.cn
+DOMAIN-SUFFIX,sm.cn
+DOMAIN-SUFFIX,so.com
+DOMAIN-SUFFIX,sogou.com
+DOMAIN-SUFFIX,uc.cn
+DOMAIN-SUFFIX,xunfei.cn
+
+# 大陆 AI 服务
+DOMAIN-SUFFIX,01.ai
+DOMAIN-SUFFIX,baichuan-ai.com
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,megvii.com
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,sensetime.com
+DOMAIN-SUFFIX,stepfun.com
+DOMAIN-SUFFIX,tiangong.cn
+DOMAIN-SUFFIX,zhipuai.cn
+
+# 办公、协作与文档
+DOMAIN-SUFFIX,canva.cn
+DOMAIN-SUFFIX,dingtalk.com
+DOMAIN-SUFFIX,feishu.cn
+DOMAIN-SUFFIX,gaoding.com
+DOMAIN-SUFFIX,kingsoft.com
+DOMAIN-SUFFIX,mubu.com
+DOMAIN-SUFFIX,processon.com
+DOMAIN-SUFFIX,shimo.im
+DOMAIN-SUFFIX,wolai.com
+DOMAIN-SUFFIX,wps.cn
+DOMAIN-SUFFIX,xmind.cn
+DOMAIN-SUFFIX,yuque.com
+
+# 开发者与云服务
+DOMAIN-SUFFIX,chinacache.com
+DOMAIN-SUFFIX,clouddn.com
+DOMAIN-SUFFIX,coding.net
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,huaweicloud.com
+DOMAIN-SUFFIX,jdcloud.com
+DOMAIN-SUFFIX,ksyun.com
+DOMAIN-SUFFIX,ucloud.cn
+DOMAIN-SUFFIX,upaiyun.com
+DOMAIN-SUFFIX,wangsu.com
+
+# 手机、家电与硬件品牌
+DOMAIN-SUFFIX,aqara.cn
+DOMAIN-SUFFIX,gree.com
+DOMAIN-SUFFIX,haier.com
+DOMAIN-SUFFIX,hisense.com
+DOMAIN-SUFFIX,honor.com
+DOMAIN-SUFFIX,huawei.com
+DOMAIN-SUFFIX,lenovo.com.cn
+DOMAIN-SUFFIX,meizu.com
+DOMAIN-SUFFIX,mi.com
+DOMAIN-SUFFIX,midea.com
+DOMAIN-SUFFIX,nubia.com
+DOMAIN-SUFFIX,oneplus.com
+DOMAIN-SUFFIX,oppo.com
+DOMAIN-SUFFIX,realme.com
+DOMAIN-SUFFIX,samsung.com.cn
+DOMAIN-SUFFIX,tcl.com
+DOMAIN-SUFFIX,vivo.com.cn
+DOMAIN-SUFFIX,xiaomi.com
+DOMAIN-SUFFIX,xiaomiyoupin.com
+DOMAIN-SUFFIX,yeelight.com
+DOMAIN-SUFFIX,zte.com.cn
+
+# 更多电商与零售
+DOMAIN-SUFFIX,gome.com.cn
+DOMAIN-SUFFIX,kaola.com
+DOMAIN-SUFFIX,vmall.com
+DOMAIN-SUFFIX,yanxuan.163.com
+
+# 餐饮与本地生活补充
+DOMAIN-SUFFIX,heytea.com
+DOMAIN-SUFFIX,kfc.com.cn
+DOMAIN-SUFFIX,luckincoffee.com
+DOMAIN-SUFFIX,mcdonalds.com.cn
+
+# 财经、证券与保险
+DOMAIN-SUFFIX,10jqka.com.cn
+DOMAIN-SUFFIX,caixin.com
+DOMAIN-SUFFIX,china-life.com.cn
+DOMAIN-SUFFIX,chinaclear.cn
+DOMAIN-SUFFIX,citics.com
+DOMAIN-SUFFIX,cls.cn
+DOMAIN-SUFFIX,cnstock.com
+DOMAIN-SUFFIX,cpic.com.cn
+DOMAIN-SUFFIX,eastmoney.com
+DOMAIN-SUFFIX,gf.com.cn
+DOMAIN-SUFFIX,gtja.com
+DOMAIN-SUFFIX,hexun.com
+DOMAIN-SUFFIX,htsec.com
+DOMAIN-SUFFIX,jrj.com.cn
+DOMAIN-SUFFIX,newchinalife.com
+DOMAIN-SUFFIX,picc.com.cn
+DOMAIN-SUFFIX,pingan.com
+DOMAIN-SUFFIX,sse.com.cn
+DOMAIN-SUFFIX,stockstar.com
+DOMAIN-SUFFIX,szse.cn
+DOMAIN-SUFFIX,taikang.com
+DOMAIN-SUFFIX,wallstreetcn.com
+DOMAIN-SUFFIX,xueqiu.com
+DOMAIN-SUFFIX,yicai.com
+
+# 更多银行
+DOMAIN-SUFFIX,bankofbeijing.com.cn
+DOMAIN-SUFFIX,bankofshanghai.com
+DOMAIN-SUFFIX,czbank.com
+DOMAIN-SUFFIX,hxb.com.cn
+DOMAIN-SUFFIX,nbcb.com.cn
+
+# 支付补充
+DOMAIN-SUFFIX,bestpay.com.cn
+DOMAIN-SUFFIX,chinaums.com
+DOMAIN-SUFFIX,lakala.com
+DOMAIN-SUFFIX,yeepay.com
+
+# 房产、招聘与二手
+DOMAIN-SUFFIX,51job.com
+DOMAIN-SUFFIX,ganji.com
+DOMAIN-SUFFIX,ke.com
+DOMAIN-SUFFIX,lagou.com
+DOMAIN-SUFFIX,liepin.com
+DOMAIN-SUFFIX,zhaopin.com
+DOMAIN-SUFFIX,zhipin.com
+
+# 教育与考试
+DOMAIN-SUFFIX,chaoxing.com
+DOMAIN-SUFFIX,fenbi.com
+DOMAIN-SUFFIX,huatu.com
+DOMAIN-SUFFIX,icourse163.org
+DOMAIN-SUFFIX,koolearn.com
+DOMAIN-SUFFIX,offcn.com
+DOMAIN-SUFFIX,tal.com
+DOMAIN-SUFFIX,xdf.cn
+DOMAIN-SUFFIX,xueersi.com
+DOMAIN-SUFFIX,xuetangx.com
+DOMAIN-SUFFIX,yuanfudao.com
+DOMAIN-SUFFIX,yuketang.cn
+DOMAIN-SUFFIX,zhihuishu.com
+DOMAIN-SUFFIX,zuoyebang.com
+
+# 医疗健康
+DOMAIN-SUFFIX,111.com.cn
+DOMAIN-SUFFIX,dxy.cn
+DOMAIN-SUFFIX,guahao.com
+DOMAIN-SUFFIX,haodf.com
+DOMAIN-SUFFIX,jianke.com
+
+# 汽车与新能源车
+DOMAIN-SUFFIX,bitauto.com
+DOMAIN-SUFFIX,byd.com
+DOMAIN-SUFFIX,changan.com.cn
+DOMAIN-SUFFIX,che168.com
+DOMAIN-SUFFIX,chery.cn
+DOMAIN-SUFFIX,gac.com.cn
+DOMAIN-SUFFIX,geely.com
+DOMAIN-SUFFIX,guazi.com
+DOMAIN-SUFFIX,gwm.com.cn
+DOMAIN-SUFFIX,lixiang.com
+DOMAIN-SUFFIX,nio.com
+DOMAIN-SUFFIX,saicmotor.com
+DOMAIN-SUFFIX,tuhu.cn
+DOMAIN-SUFFIX,xiaopeng.com
+DOMAIN-SUFFIX,yiche.com
+
+# 航空、酒店与旅游补充
+DOMAIN-SUFFIX,atour.com
+DOMAIN-SUFFIX,bthhotels.com
+DOMAIN-SUFFIX,hainanairlines.com
+DOMAIN-SUFFIX,huazhu.com
+DOMAIN-SUFFIX,jinjiang.com
+DOMAIN-SUFFIX,juneyaoair.com
+DOMAIN-SUFFIX,ly.com
+DOMAIN-SUFFIX,mafengwo.cn
+DOMAIN-SUFFIX,shenzhenair.com
+DOMAIN-SUFFIX,sichuanair.com
+DOMAIN-SUFFIX,springairlines.com
+DOMAIN-SUFFIX,tuniu.com
+DOMAIN-SUFFIX,xiamenair.com
+
+# 快递与物流
+DOMAIN-SUFFIX,best-inc.com
+DOMAIN-SUFFIX,chinapost.com.cn
+DOMAIN-SUFFIX,deppon.com
+DOMAIN-SUFFIX,ems.com.cn
+DOMAIN-SUFFIX,jdl.com
+DOMAIN-SUFFIX,sf-express.com
+DOMAIN-SUFFIX,sto.cn
+DOMAIN-SUFFIX,yto.net.cn
+DOMAIN-SUFFIX,yundaex.com
+DOMAIN-SUFFIX,zto.com
+
+# 游戏与游戏媒体
+DOMAIN-SUFFIX,17173.com
+DOMAIN-SUFFIX,3dmgame.com
+DOMAIN-SUFFIX,37.com
+DOMAIN-SUFFIX,4399.com
+DOMAIN-SUFFIX,7k7k.com
+DOMAIN-SUFFIX,ali213.net
+DOMAIN-SUFFIX,gamersky.com
+DOMAIN-SUFFIX,lilith.com
+DOMAIN-SUFFIX,mihoyo.com
+DOMAIN-SUFFIX,perfectworld.com
+DOMAIN-SUFFIX,seasun.com
+DOMAIN-SUFFIX,wanmei.com
+DOMAIN-SUFFIX,xishanju.com
+DOMAIN-SUFFIX,yoozoo.com
+DOMAIN-SUFFIX,yuanshen.com
+DOMAIN-SUFFIX,ztgame.com
+
+# 动漫、小说与阅读
+DOMAIN-SUFFIX,17k.com
+DOMAIN-SUFFIX,acfun.cn
+DOMAIN-SUFFIX,ciweimao.com
+DOMAIN-SUFFIX,dongmanmanhua.cn
+DOMAIN-SUFFIX,faloo.com
+DOMAIN-SUFFIX,hongxiu.com
+DOMAIN-SUFFIX,jjwxc.net
+DOMAIN-SUFFIX,kuaikanmanhua.com
+DOMAIN-SUFFIX,qidian.com
+DOMAIN-SUFFIX,readnovel.com
+DOMAIN-SUFFIX,sfacg.com
+DOMAIN-SUFFIX,zongheng.com
+
+# 音频与直播补充
+DOMAIN-SUFFIX,huajiao.com
+DOMAIN-SUFFIX,immomo.com
+DOMAIN-SUFFIX,lizhi.fm
+DOMAIN-SUFFIX,qingting.fm
+DOMAIN-SUFFIX,soulapp.cn
+DOMAIN-SUFFIX,tantanapp.com
+DOMAIN-SUFFIX,ximalaya.com
+DOMAIN-SUFFIX,yy.com
+
+# 社区、博客与技术站
+DOMAIN-SUFFIX,cnblogs.com
+DOMAIN-SUFFIX,csdn.net
+DOMAIN-SUFFIX,huaban.com
+DOMAIN-SUFFIX,jianshu.com
+DOMAIN-SUFFIX,juejin.cn
+DOMAIN-SUFFIX,lofter.com
+DOMAIN-SUFFIX,oschina.net
+DOMAIN-SUFFIX,segmentfault.com
+DOMAIN-SUFFIX,zcool.com.cn
+
+# 科技与新闻媒体补充
+DOMAIN-SUFFIX,36kr.com
+DOMAIN-SUFFIX,chinadaily.com.cn
+DOMAIN-SUFFIX,donews.com
+DOMAIN-SUFFIX,geekpark.net
+DOMAIN-SUFFIX,huxiu.com
+DOMAIN-SUFFIX,ifanr.com
+DOMAIN-SUFFIX,ithome.com
+DOMAIN-SUFFIX,leiphone.com
+DOMAIN-SUFFIX,mydrivers.com
+DOMAIN-SUFFIX,pconline.com.cn
+DOMAIN-SUFFIX,pingwest.com
+DOMAIN-SUFFIX,sspai.com
+DOMAIN-SUFFIX,tmtpost.com
+DOMAIN-SUFFIX,yesky.com
+DOMAIN-SUFFIX,zol.com.cn
+
+# 安全软件
+DOMAIN-SUFFIX,huorong.cn
+DOMAIN-SUFFIX,rising.com.cn
+
+# 邮箱补充
+DOMAIN-SUFFIX,139.com
+
+# 中国大陆公共 DNS
+IP-CIDR,114.114.114.114/32,no-resolve
+IP-CIDR,119.29.29.29/32,no-resolve
+IP-CIDR,180.76.76.76/32,no-resolve
+IP-CIDR,223.5.5.5/32,no-resolve
+IP-CIDR,223.6.6.6/32,no-resolve
+IP-CIDR6,2400:3200::1/128,no-resolve
+IP-CIDR6,2400:3200:baba::1/128,no-resolve
 
 # 中国大陆 IP 兜底
 # 放在域名规则之后，用于匹配解析到中国大陆 IP 的连接
