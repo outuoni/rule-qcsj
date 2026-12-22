@@ -1,0 +1,22 @@
+# MuseAI - Clash 规则集
+# 人工智能 Muse AI（muse.ai / Meta AI）分流规则，规则总数：4
+# 来源：outuoni/loon-rule 的 rule/MuseAI.lsr
+# 本文件不含策略，供 RULE-SET 引用时自选策略。
+#
+# 使用示例：
+# rule-providers:
+#   MuseAI:
+#     type: http
+#     behavior: classical
+#     format: yaml
+#     url: https://raw.githubusercontent.com/outuoni/rule-qcsj/main/Clash/rule/MuseAI.yaml
+#     path: ./ruleset/MuseAI.yaml
+#     interval: 86400
+# rules:
+#   - RULE-SET,MuseAI,<策略>
+
+payload:
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,fbcdn.net
